@@ -30,7 +30,7 @@ It is organised by the following activities:
 * [Documentation](#documentation)
    * [Sprint Artifacts](#sprint-artifacts)
    * [Development](#development)
-   * [Survey Results](#Survey Results)
+   * [Survey Results](#Survey-Results)
    * [Team](#Team)
 
 Contributions are expected to be made exclusively by the initial team, but we may open them to the community, after the course, in all areas and topics: requirements, technologies, development, experimentation, testing, etc.
