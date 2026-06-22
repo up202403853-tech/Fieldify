@@ -30,6 +30,7 @@ It is organised by the following activities:
 * [Documentation](#documentation)
    * [Sprint Artifacts](#sprint-artifacts)
    * [Development](#development)
+   * [Survey Results](#Survey-Results)
    * [Team](#Team)
 
 Contributions are expected to be made exclusively by the initial team, but we may open them to the community, after the course, in all areas and topics: requirements, technologies, development, experimentation, testing, etc.
@@ -444,6 +445,9 @@ You can find below information and references related with the project managemen
 ### Development
 - [Setup Guide](docs/SETUP.md)
 - [AI Usage](docs/AI_usage.md)
+
+### Survey Results
+- [Survey Results](docs/fieldify_survey_results.md)
 
 ### Team
 - [Happiness Meters](https://docs.google.com/spreadsheets/d/1E9BWX1s9wP3ozlXBnD-Zo8FKqtuoXSx8bENAtA6dPdo/edit?gid=1568708529#gid=1568708529)
