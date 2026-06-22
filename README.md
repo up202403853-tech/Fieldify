@@ -449,5 +449,8 @@ You can find below information and references related with the project managemen
 ### Survey Results
 - [Survey Results](docs/fieldify_survey_results.md)
 
+### Pitch
+- [Pitch](docs/pitch.md)
+
 ### Team
 - [Happiness Meters](https://docs.google.com/spreadsheets/d/1E9BWX1s9wP3ozlXBnD-Zo8FKqtuoXSx8bENAtA6dPdo/edit?gid=1568708529#gid=1568708529)
